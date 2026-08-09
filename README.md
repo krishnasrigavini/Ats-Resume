@@ -13,5 +13,11 @@ An AI-powered web app that checks resumes against job descriptions and gives ATS
 - Get ATS score + improvement suggestions
 - Keyword analysis
 
-## How to Run
+# How to Run
 1. Install dependencies:
+   pip install -r requirements.txt
+   
+2. Run the app:
+   python app.py
+   
+3. Open browser: http://localhost:5000
